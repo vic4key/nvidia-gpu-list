@@ -1,5 +1,5 @@
 {
-  "date_time": "2026-09-30T13:22:14.000Z",
+  "date_time": "2026-10-17T11:25:28.000Z",
   "list": [
     {
       "name": "Data Center",
@@ -130,6 +130,10 @@
           "list": [
             {
               "name": "NVIDIA GB10 (DGX Spark)",
+              "compute_capability": "12.1"
+            },
+            {
+              "name": "NVIDIA RTX Spark N1X",
               "compute_capability": "12.1"
             }
           ]
